@@ -1,0 +1,372 @@
+*{
+    box-shadow: none;
+    padding: 0;
+    margin: 0;
+}
+
+p{
+    font-family: "Inter", sans-serif;
+}
+
+header{
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr 2fr 1fr 1fr;
+    justify-items: center;
+    background-color: #D5D4FF;
+    align-items: center;
+    height: 12vh;
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header a{
+    font-family: "Inter", sans-serif;
+    font-size: 19px;
+    font-weight: 500;
+    text-decoration: none;
+    color: black;
+}
+
+header a:first-of-type{
+    font-family: "Pathway Extreme", sans-serif;
+    color: #FFA1A1;
+    font-size: 48px;
+    font-weight: 600;
+}
+
+header a:first-of-type span{
+    color: #0F0A96;
+}
+
+.outros{
+    position: relative;
+}
+
+.outros::after{
+    content: "";
+    position: absolute;
+    background-color: #000000;
+    left: 0;
+    bottom: -5px;
+    width: 0%;
+    height: 2px;
+    transition: ease 0.3s;
+}
+
+.outros:hover::after{
+    transform: scale(1);
+    width: 100%;
+}
+
+.outros:last-of-type::after{
+    bottom: -2px;
+}
+
+h1{
+    font-family: "Inter", sans-serif;
+    color: #0F0A96;
+}
+
+.pesquisa{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background :white;
+    width: 350px;
+    height: 48px;
+    padding: 0 15px;
+    border-radius: 12px;
+    box-shadow: 0 0 30px rgba(255, 255, 255, 0.8);
+}
+
+.pesquisa img{
+    width: 22px;
+    height: 22px;
+}
+
+.pesquisa input{
+    flex: 1;
+    border: none;
+    outline: none;
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+}
+
+.pesquisa input::placeholder{
+    color:#BDBDBD;
+    font-weight:600;
+}
+
+.pesquisa button{
+    border: none;
+    background: #FFA1A1;
+    color: #0F0A96;
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-family: "Inter", sans-serif;
+    font-size: 18px;
+    transition: ease-in-out 0.3s;
+}
+
+.pesquisa button:hover{
+    background: #ff8e8e;
+    color:rgb(255, 255, 255);
+    text-shadow:
+        1px 0 #000000,
+       -1px 0 #000000,
+        0 1px #000000,
+        0 -1px #000000,
+        1px 1px #000000,
+       -1px -1px #000000,
+        1px -1px #000000,
+       -1px 1px #000000;
+}
+
+footer{
+    display: grid;
+    grid-template-columns: 0.5fr 0.5fr 0.5fr 0.5fr 0.5fr;
+    justify-items: center;
+    background-color: #D5D4FF;
+    padding:40px 0;
+    height:auto;
+    align-items: start;
+}
+
+footer h1{
+    font-size: 24px;
+}
+
+footer p{
+    font-size: 18px;
+    font-weight: 500;
+    padding-bottom: 10px;
+}
+
+footer #info p{
+    text-align: center;
+}
+
+#info{
+    grid-column: 2;
+    display: grid;
+    grid-template-rows: 0.5fr 0.5fr 0.5fr 0.5fr 0.5fr;
+}
+
+#cont{
+    grid-column: 3;
+    display: grid;
+    grid-template-rows: 0.5fr 0.5fr 0.5fr 0.5fr 0.5fr;
+}
+
+#Ultimo{
+    grid-column: 4;
+    display: grid;
+    grid-template-rows: 0.5fr 0.5fr 0.5fr 0.5fr 0.5fr;
+    grid-template-columns: auto 0.5fr;
+}
+
+#Ultimo p:last-of-type{
+    color: #0F0A96;
+}
+
+#Ultimo p{
+    grid-row: 5;
+}
+
+#Ultimo form{
+    grid-row: 3;
+    grid-column: 1;
+    display: grid;
+    grid-template-columns: auto 0.3fr;
+    height: auto;
+    gap: 1px;
+}
+
+#Ultimo form input{
+    height: 35px;
+    border-width: 0;
+    border-radius: 5px;
+}
+
+#Ultimo form input::placeholder{
+    font-size: 15px;
+    padding-left: 2%;
+    font-family: "Inter", sans-serif;
+}
+
+#Ultimo form button{
+    font-size: 15px;
+    height: 35px;
+    color: #0F0A96;
+    background-color: white;
+    border-width: 0;
+    border-radius: 4px;
+    font-family: "Inter", sans-serif;
+}
+
+#Ultimo p:last-of-type span{
+    color: #FFA1A1;
+}
+
+.produto{
+    max-width:1200px;
+    margin:80px auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:80px;
+    padding:0 20px;
+}
+
+.imagem-produto{
+    width:500px;
+    height:725px;
+    background:#fff;
+    border-radius:30px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    box-shadow:0 5px 18px rgba(0,0,0,.18);
+}
+
+.imagem-produto img{
+    width:95%;
+    height:auto;
+}
+
+.info-produto{
+    width:520px;
+    display:flex;
+    flex-direction:column;
+}
+
+.info-produto h1{
+    color:#000;
+    font-size:50px;
+    margin-bottom:20px;
+}
+
+.descricao{
+    width:470px;
+    font-size:17px;
+    line-height:1.6;
+    color:#666;
+    margin-bottom:35px;
+}
+
+.preco{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin-bottom:45px;
+}
+
+.texto{
+    font-size:30px;
+    font-weight:700;
+    color:#000;
+    font-family: "Inter", sans-serif;
+}
+
+.antigo{
+    font-size:30px;
+    font-weight:700;
+    color:#0F0A96;
+    background: linear-gradient(90deg, #0F0A96, black, #0F0A96);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-family: "Inter", sans-serif;
+}
+
+.desconto{
+    font-size:30px;
+    color:red;
+    text-decoration:line-through;
+    font-family: "Inter", sans-serif;
+}
+
+.novo{
+    font-size:30px;
+    font-weight:800;
+    background: linear-gradient(90deg, #B10000, black, #B10000);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-family: "Inter", sans-serif;
+}
+
+.comprar{
+    width:100%;
+    height:85px;
+    background:#FFA1A1;
+    border:none;
+    border-radius:18px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:25px;
+    font-size:30px;
+    font-weight:700;
+    color:#0F0A96;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.comprar:hover{
+    background:#ff8c8c;
+    color: #ffffff;
+    transform:translateY(-3px);
+    text-shadow:
+        1px 0 #000000,
+       -1px 0 #000000,
+        0 1px #000000,
+        0 -1px #000000,
+        1px 1px #000000,
+       -1px -1px #000000,
+        1px -1px #000000,
+       -1px 1px #000000;
+}
+
+.comprar img{
+    width:42px;
+}
+
+.info-produto h2{
+    margin-top:45px;
+    margin-bottom:20px;
+    font-size:38px;
+    color:#000;
+    font-family: "Inter", sans-serif;
+}
+
+.tamanhos{
+    display:flex;
+    gap:15px;
+}
+
+.tamanhos button{
+    width:72px;
+    height:72px;
+    border:none;
+    background:#ECECEC;
+    font-size:28px;
+    font-weight:700;
+    cursor:pointer;
+    transition:.25s;
+}
+
+.tamanhos button:hover{
+    background:#0F0A96;
+    color:#ffffff;
+    text-shadow:
+        1px 0 #000000,
+       -1px 0 #000000,
+        0 1px #000000,
+        0 -1px #000000,
+        1px 1px #000000,
+       -1px -1px #000000,
+        1px -1px #000000,
+       -1px 1px #000000;
+}

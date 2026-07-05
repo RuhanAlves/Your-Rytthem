@@ -1,0 +1,364 @@
+*{
+    box-shadow: none;
+    padding: 0;
+    margin: 0;
+}
+
+p{
+    font-family: "Inter", sans-serif;
+}
+
+header{
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr 2fr 1fr 1fr;
+    justify-items: center;
+    background-color: #D5D4FF;
+    align-items: center;
+    height: 12vh;
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+main{
+    display: grid;
+    grid-template-rows: auto auto auto auto auto;
+    min-height:100vh;
+}
+
+header a{
+    font-family: "Inter", sans-serif;
+    font-size: 19px;
+    font-weight: 500;
+    text-decoration: none;
+    color: black;
+}
+
+header a:first-of-type{
+    font-family: "Pathway Extreme", sans-serif;
+    color: #FFA1A1;
+    font-size: 48px;
+    font-weight: 600;
+}
+
+header a:first-of-type span{
+    color: #0F0A96;
+}
+
+#Logo div{
+    width: 100%;
+    height: 2px;
+    background-color: black;
+}
+
+.outros{
+    position: relative;
+}
+
+.outros::after{
+    content: "";
+    position: absolute;
+    background-color: #000000;
+    left: 0;
+    bottom: -5px;
+    width: 0%;
+    height: 2px;
+    transition: ease 0.3s;
+}
+
+.outros:last-of-type::after{
+    bottom: -2px;
+}
+
+.outros:hover::after{
+    transform: scale(1);
+    width: 100%;
+}
+
+h1{
+    font-family: "Inter", sans-serif;
+    color: #0F0A96;
+}
+
+.pesquisa{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background :white;
+    width: 350px;
+    height: 48px;
+    padding: 0 15px;
+    border-radius: 12px;
+    box-shadow: 0 0 30px rgba(255, 255, 255, 0.8);
+}
+
+.pesquisa img{
+    width: 22px;
+    height: 22px;
+}
+
+.pesquisa input{
+    flex: 1;
+    border: none;
+    outline: none;
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+}
+
+.pesquisa input::placeholder{
+    color:#BDBDBD;
+    font-weight:600;
+}
+
+.pesquisa button{
+    border: none;
+    background: #FFA1A1;
+    color: #0F0A96;
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-family: "Inter", sans-serif;
+    font-size: 18px;
+    transition: ease-in-out 0.3s;
+}
+
+.pesquisa button:hover{
+    background: #ff8e8e;
+    color:rgb(255, 255, 255);
+    text-shadow:
+        1px 0 #000000,
+       -1px 0 #000000,
+        0 1px #000000,
+        0 -1px #000000,
+        1px 1px #000000,
+       -1px -1px #000000,
+        1px -1px #000000,
+       -1px 1px #000000;
+}
+
+footer{
+    display: grid;
+    grid-template-columns: 0.5fr 0.5fr 0.5fr 0.5fr 0.5fr;
+    justify-items: center;
+    background-color: #D5D4FF;
+    padding:40px 0;
+    height: 13.5vh;
+    align-items: start;
+}
+
+footer h1{
+    font-size: 24px;
+}
+
+footer p{
+    font-size: 18px;
+    font-weight: 500;
+    padding-bottom: 10px;
+}
+
+footer #info p{
+    text-align: center;
+}
+
+#info{
+    grid-column: 2;
+    display: grid;
+    grid-template-rows: 0.5fr 0.5fr 0.5fr 0.5fr 0.5fr;
+}
+
+#cont{
+    grid-column: 3;
+    display: grid;
+    grid-template-rows: 0.5fr 0.5fr 0.5fr 0.5fr 0.5fr;
+}
+
+#Ultimo{
+    grid-column: 4;
+    display: grid;
+    grid-template-rows: 0.5fr 0.5fr 0.5fr 0.5fr 0.5fr;
+    grid-template-columns: auto 0.5fr;
+}
+
+#Ultimo p:last-of-type{
+    color: #0F0A96;
+}
+
+#Ultimo p{
+    grid-row: 5;
+}
+
+#Ultimo form{
+    grid-row: 3;
+    grid-column: 1;
+    display: grid;
+    grid-template-columns: auto 0.3fr;
+    height: auto;
+    gap: 1px;
+}
+
+#Ultimo form input{
+    height: 35px;
+    border-width: 0;
+    border-radius: 5px;
+}
+
+#Ultimo form input::placeholder{
+    font-size: 15px;
+    padding-left: 2%;
+    font-family: "Inter", sans-serif;
+}
+
+#Ultimo form button{
+    font-size: 15px;
+    height: 35px;
+    color: #0F0A96;
+    background-color: white;
+    border-width: 0;
+    border-radius: 4px;
+    font-family: "Inter", sans-serif;
+}
+
+#Ultimo p:last-of-type span{
+    color: #FFA1A1;
+}
+
+#sweet-boy{
+    height: 88vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    position: relative;
+    min-height:60vh;
+    align-items:center;
+    position: relative;
+}
+
+#sweet-boy img{
+    width: 140%;
+    height: 100%;
+    object-fit: contain;
+    justify-self: end;
+}
+
+#sweet-boy div h1{
+    font-size: 4rem;
+    font-weight: 800;
+    line-height: 1.05;
+    letter-spacing: 3px;
+    color: white;
+    position: absolute;
+    left: 7%;
+    top: -7rem;
+    font-style: italic;
+}
+
+.titulo{
+    position: relative;
+}
+
+.borda{
+    position: absolute;
+    color: transparent;
+    -webkit-text-stroke: 4px #0F0A96;
+}
+
+.frente{
+    position: absolute;
+    color: white;
+}
+
+.destaque{
+    font-family: "Pathway Extreme", sans-serif;
+    display: flex;
+    justify-content: center;
+    z-index: 1;
+    align-items: center;
+    font-size: 48px;
+    padding-top: 30px;
+}
+
+#Produtos{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:40px;
+    padding:40px;
+    height:auto;
+}
+
+.produtos-e-desc{
+    display: flex;
+    gap: 15px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.produtos-e-desc p{
+    font-size: 24px;
+    font-weight: 500;
+    text-align: center;
+    width: 22rem;
+}
+
+.produtos-e-desc p:first-of-type{
+    margin-bottom: 10px;
+}
+
+.produtos-e-desc p:last-child{
+    color: red;
+}
+
+.produtos-e-desc p:last-child span{
+    background: linear-gradient(to right, black, red);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.dsuperb{
+    background-image: url(img/Daniel\ -\ Super\ Baggy.png);
+}
+
+.waveto {
+    background-image: url(img/Wave\ to\ Earth\ -\ hoddie.png);
+}
+
+.themarias{
+    background-image: url(img/The\ Marias\ -\ Boxy.png);
+    
+}
+
+.dsuperb, .waveto, .themarias{
+    margin-bottom: 2rem;
+    width: 100%;
+    background-size: cover;
+    background-position: bottom;
+    filter: drop-shadow(5px 7px 4px rgba(0, 0, 0, 25%));
+    border-radius: 7%;
+    width:80%;
+    max-width:380px;
+    height: 50vh;
+}
+
+.Ouça{
+    font-family: "Pathway Extreme", sans-serif;
+    display: flex;
+    justify-content: center;
+    z-index: 1;
+    align-items: center;
+    font-size: 48px;
+    margin-top:34px;
+    margin-bottom:60px;
+}
+
+#spotify{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-items: center;
+}
+
+#spotify iframe{
+    width: 80%;
+    margin-bottom: 50px;
+}
+
